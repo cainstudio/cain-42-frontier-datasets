@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.group.manifest.v1",
+ "files": {
+  "data/frontier_benchmarks/arc_agi_1_master.zip": "41d34778e944fe3a6e8192a6b3777d0c78818839b4fb6db98526f129781b2c58",
+  "data/frontier_benchmarks/e280_arc1_eval.json": "f606553bd0d5b6c0c52f52554eb994b300b028fc398df6a1674d316ad358eb46",
+  "data/frontier_benchmarks/e280_arc2_eval.json": "d3c5417fe710e3e07db0f7b8c96775a5e2c869c99052ea31fb622633cd207f30",
+  "data/frontier_benchmarks/HumanEval.jsonl.gz": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+  "data/frontier_benchmarks/cladder-v1-questions.json": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40",
+  "data/frontier_benchmarks/arc_agi_2_main.zip": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+  "data/frontier_benchmarks/humaneval.parquet": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+  "data/frontier_benchmarks/cladder-v1-meta-models.json": "f288ed9046a1ef5e39c0dbf6b971b8a3a485887130b7831dc5da4fe2af5d64b5"
+ },
+ "count": 8,
+ "excluded_secret_like": 0
+}
